@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dog Crud</title>
+    <link rel="stylesheet" href="style/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Dog Crud</h1>
+      <button id="btnHeaderAgregar" class="btn-oculto">Agregar mascota</button>
+    </header>
+
+    <main id="mainContainer">
+      <div id="vistaVacia" class="vista-vacia">
+        <button id="btnCentroAgregar" class="btn-grande">
+          Agregar mascota
+        </button>
+      </div>
+
+      <div id="gridMascotas" class="dog-grid btn-oculto"></div>
+    </main>
+
+    <div id="modalFormulario" class="modal">
+      <div class="modal-box">
+        <div class="modal-header">
+          <h2 id="tituloModal">Agregar Mascota</h2>
+          <span id="btnCerrarForm" class="btn-cerrar">X</span>
+        </div>
+
+        <div class="inputs-group">
+          <input type="text" id="nombre" placeholder="Nombre" />
+          <input type="text" id="apellido" placeholder="Apellido" />
+          <input type="email" id="correo" placeholder="Correo" />
+          <input type="tel" id="telefono" placeholder="Teléfono" />
+          <select id="pais">
+            <option value="">País</option>
+            <option value="Perú">Perú</option>
+            <option value="México">México</option>
+            <option value="Colombia">Colombia</option>
+            <option value="Argentina">Argentina</option>
+            <option value="Uruguay">Uruguay</option>
+            <option value="Chile">Chile</option>
+            <option value="Venezuela">Venezuela</option>
+          </select>
+          <input type="url" id="urlFoto" placeholder="URL de Fotografía..." />
+        </div>
+        <textarea
+          id="descripcion"
+          placeholder="Descripcion Breve de tu mascota..."
+        ></textarea>
+
+        <div class="botones">
+          <button id="btnAceptarForm">Aceptar</button>
+          <button id="btnCancelarForm">Cancelar</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="modalEliminar" class="modal">
+      <div class="modal-box text-center">
+        <div class="modal-header-right">
+          <span id="btnCerrarEliminar" class="btn-cerrar">X</span>
+        </div>
+        <p>¿Estás seguro que quieres eliminar a esta mascota?</p>
+        <div class="botones">
+          <button id="btnConfirmarEliminar">Aceptar</button>
+          <button id="btnCancelarEliminar">Cancelar</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
